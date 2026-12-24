@@ -1,0 +1,2 @@
+block_timestamp,log_index,token_contract,event,amount_raw_hex,amount_arb
+2023-09-25 02:20:03,0,0x912ce59144191c1204e64559fe8253a0e49e6548,Transfer from distributor to DAO treasury,0x39724484fb4497937a8012,69448385.458

@@ -1,0 +1,2 @@
+n_rows,duplicate_rows,addresses,weeks,bad_address,null_fee,zero_fee,weeks_with_only_failed,ok_txs,failed_txs,fee_eth,max_txs_one_address_week
+40970707,0,12333097,69,0,0,502262,68211,292540273,18201380,35704.1,390502

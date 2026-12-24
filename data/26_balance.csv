@@ -1,0 +1,25 @@
+comparison,feature,std_diff_before,std_diff_after
+v1 low reward,weeks,0.7778,0.0044
+v1 low reward,lntxs,1.6355,0.024
+v1 low reward,lndays,1.1214,0.0292
+v1 low reward,lnfee,2.0029,0.1896
+v1 low reward,recency,-0.5335,0.0015
+v1 low reward,feb,0.5261,0.1742
+v2 low reward (main),weeks,0.7778,0.0062
+v2 low reward (main),lntxs,1.6355,0.0274
+v2 low reward (main),lndays,1.1214,0.0272
+v2 low reward (main),lnfee,2.0029,0.199
+v2 low reward (main),recency,-0.5335,0.0036
+v2 low reward (main),feb,0.5261,0.0
+v2 all rewards,weeks,0.8339,0.0015
+v2 all rewards,lntxs,1.5179,-0.0017
+v2 all rewards,lndays,1.1502,0.0051
+v2 all rewards,lnfee,1.9336,0.1493
+v2 all rewards,recency,-0.6983,0.0012
+v2 all rewards,feb,0.7155,0.0
+"v2 low reward, first seen since Oct 2022",weeks,0.8398,0.0026
+"v2 low reward, first seen since Oct 2022",lntxs,1.7061,0.0216
+"v2 low reward, first seen since Oct 2022",lndays,1.1679,0.0344
+"v2 low reward, first seen since Oct 2022",lnfee,2.1139,0.1675
+"v2 low reward, first seen since Oct 2022",recency,-0.5271,-0.004
+"v2 low reward, first seen since Oct 2022",feb,0.5534,0.0

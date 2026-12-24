@@ -1,0 +1,10 @@
+kpi_order,kpi,value,unit
+1,Claimers active in month 4,0.4217441109340683,share
+2,Rewarded addresses active in month 4,0.3496,share
+3,Similar addresses without a reward,0.168,share
+4,"Plausible effect, low (pp)",12.6251,pp
+5,"Plausible effect, high (pp)",18.1592,pp
+6,Airdrop cost,1466664952.51325,usd
+7,Claimer fees as share of cost,0.009993484179794352,share
+8,"Cost per extra retained address, low",5092.830108002745,usd
+9,"Cost per extra retained address, high",7325.226770262685,usd

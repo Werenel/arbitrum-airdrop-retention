@@ -1,0 +1,7 @@
+version,reward_group,addresses,placebo_last,main,main_strict,late
+1) all addresses,low,160163,0.1478,0.3496,0.1558,0.2334
+1) all addresses,none,1221224,0.1324,0.168,0.0644,0.1103
+2) without behaviour groups,low,149950,0.1543,0.3559,0.1585,0.2383
+2) without behaviour groups,none,1209750,0.1357,0.171,0.0666,0.1119
+3) without any farm sign,low,131183,0.1636,0.3784,0.1712,0.259
+3) without any farm sign,none,1209430,0.1397,0.1759,0.0689,0.1139

@@ -1,0 +1,26 @@
+metric,value,note
+airdrop_cost_usd,1466664952.51325,independent recalculation by day
+airdrop_cost_usd_sql,1466664953.0,sql/30
+claimer_fees_usd,14657093.0,"all claimers, 2023-03-20 to 2023-12-31"
+claimer_fees_share_of_cost,0.009993484179794352,
+claimer_net_profit_usd,4430523.182346426,net share 0.302
+network_fees_usd,56744783.15100265,"all senders, same period"
+network_fees_share_of_cost,0.03868967009388602,
+cost_per_retained_usd,5973.66691881558,all claimers with follow-up
+low_reward_cost_per_address_usd,924.8172049724343,
+low_reward_cost_per_extra_retained_usd,5092.830108002745,effect 18.2 pp
+low_reward_cost_per_extra_retained_usd_high,7325.226770262685,effect 12.6 pp
+low_reward_extra_fee_per_address_usd (cap $100),8.871424029675463,95% CI 8.76 to 8.99
+low_reward_payback_share (cap $100),0.009592624339141582,
+low_reward_extra_fee_per_address_usd (cap $1000),8.908917106778317,95% CI 8.69 to 9.13
+low_reward_payback_share (cap $1000),0.00963316540704264,
+low_reward_extra_fee_per_address_usd (no cap),-8.769014533928354,95% CI -20.73 to 3.19
+low_reward_payback_share (no cap),-0.009481889487760697,
+all_rewards_cost_per_address_usd,2339.0804549033783,
+all_rewards_cost_per_extra_retained_usd,11031.889292990008,effect 21.2 pp
+all_rewards_extra_fee_per_address_usd (cap $100),11.960943290333926,95% CI 11.59 to 12.34
+all_rewards_payback_share (cap $100),0.0051135236777599445,
+all_rewards_extra_fee_per_address_usd (cap $1000),8.411863885478745,95% CI 5.94 to 10.88
+all_rewards_payback_share (cap $1000),0.003596226828301303,
+all_rewards_extra_fee_per_address_usd (no cap),-288.09169547124213,95% CI -491.56 to -84.63
+all_rewards_payback_share (no cap),-0.12316450888524162,
